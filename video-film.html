@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Video &amp; Film — Lada Tatarkina</title>
+  <meta name="description" content="A selection of video production, editing and visual storytelling projects.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/site-header.js" defer></script>
+</head>
+<body>
+
+  <header class="site-header container">
+    <a class="back-link" href="index.html">← Back</a>
+    <h1 class="site-name">Video &amp; Film</h1>
+    <p class="site-intro">A selection of video production, editing and visual storytelling projects.</p>
+  </header>
+
+  <main class="container">
+    <h2 class="section-title">Selected Work</h2>
+
+    <!--
+      Each card's media frame adapts to what you put inside it:
+      - Placeholder only: set a ratio per card, e.g. style="--media-ratio: 16 / 9"
+      - Real image: <a class="work-card__image" href="..."><img src="..." alt="..."></a>
+      - Playable video: place <video controls> inside a .work-card__image container.
+        Media frames follow the file's own proportions.
+      Point both links in a card at that project's page.
+    -->
+    <ul class="work-grid">
+      <li class="work-card">
+        <div class="work-card__image">
+          <video src="video portoflio/vintage_cup.mp4" controls playsinline preload="metadata" aria-label="Project 01"></video>
+        </div>
+        <div class="work-card__caption">
+          <h3 class="work-card__title">Atmospheric Reel (2023)</h3>
+          <a class="link-underline" href="video-film-01.html">View →</a>
+        </div>
+      </li>
+      <li class="work-card">
+        <div class="work-card__image">
+          <video src="video portoflio/party_recap.MP4" controls playsinline preload="metadata" aria-label="Project 02"></video>
+        </div>
+        <div class="work-card__caption">
+          <h3 class="work-card__title">Party Recap (2023)</h3>
+          <a class="link-underline" href="video-film-02.html">View →</a>
+        </div>
+      </li>
+      <li class="work-card">
+        <div class="work-card__image">
+          <video src="video portoflio/concert_recap.mp4" controls playsinline preload="metadata" aria-label="Project 03"></video>
+        </div>
+        <div class="work-card__caption">
+          <h3 class="work-card__title">Concert Recap (2022)</h3>
+          <a class="link-underline" href="video-film-03.html">View →</a>
+        </div>
+      </li>
+      <li class="work-card">
+        <div class="work-card__image">
+          <video src="video portoflio/recipe_reel.mp4" controls playsinline preload="metadata" aria-label="Project 04"></video>
+        </div>
+        <div class="work-card__caption">
+          <h3 class="work-card__title">Recipe Reel (2023)</h3>
+          <a class="link-underline" href="video-film-04.html">View →</a>
+        </div>
+      </li>
+    </ul>
+  </main>
+
+</body>
+</html>

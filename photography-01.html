@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Project 01 — Photography — Lada Tatarkina</title>
+  <meta name="description" content="A still-life photograph of fruit and porcelain tableware by Lada Tatarkina.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/site-header.js" defer></script>
+</head>
+<body>
+
+  <header class="site-header container">
+    <a class="back-link" href="photography.html">← Back</a>
+    <h1 class="site-name">Still Life Editorial</h1>
+    <p class="site-intro project-intro">A series of editorial-style still-life photographs for social media, showcasing home décor in contextual settings. Combining practical product presentation with an elevated visual approach, the images highlight the objects in use while inspiring ideas for interior styling.</p>
+  </header>
+
+  <main class="container">
+    <div class="project-media project-gallery">
+      <a href="photography/home-decor-candlelight-still-life.jpg"><img src="photography/home-decor-candlelight-still-life.jpg" alt="Soft-focus detail of fruit, candlelight and porcelain tableware"></a>
+      <a href="photography/rose-table-still-life.jpg"><img src="photography/rose-table-still-life.jpg" alt="Still life of roses, fruit and porcelain tableware"></a>
+      <a href="photography/fruit-table-still-life.jpg"><img src="photography/fruit-table-still-life.jpg" alt="Still life of fruit and porcelain tableware in a softly lit interior"></a>
+    </div>
+
+    <div class="project-details">
+      <div class="project-details__main">
+        <section class="detail">
+          <h2 class="detail__title">My Role</h2>
+          <p class="detail__text">Set Design, Photography</p>
+        </section>
+        <section class="detail">
+          <h2 class="detail__title">Project Type</h2>
+          <p class="detail__text">Client</p>
+        </section>
+      </div>
+      <div class="project-details__side">
+        <section class="detail">
+          <h2 class="detail__title">Tools</h2>
+          <p class="detail__text">Digital Camera</p>
+        </section>
+        <section class="detail">
+          <h2 class="detail__title">Year</h2>
+          <p class="detail__text">2023</p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <dialog class="image-lightbox" data-image-lightbox aria-label="Image preview">
+    <button class="image-lightbox__close" type="button" data-lightbox-close aria-label="Close image" autofocus>&times;</button>
+    <img alt="Expanded Project 01 photography image">
+  </dialog>
+  <script src="js/image-lightbox.js" defer></script>
+
+</body>
+</html>

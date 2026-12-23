@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Project 03 — Photography — Lada Tatarkina</title>
+  <meta name="description" content="A porcelain teapot still-life photograph by Lada Tatarkina.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/site-header.js" defer></script>
+</head>
+<body>
+
+  <header class="site-header container">
+    <a class="back-link" href="photography.html">← Back</a>
+    <h1 class="site-name">Showroom Stories</h1>
+    <p class="site-intro project-intro">A series of interior photographs showcasing a décor showroom through its layout, product displays and carefully considered styling. Using atmospheric lighting and thoughtful object placement, the images capture the brand's identity through an invitin narrative of aesthetics and lifestyle-oriented manner.</p>
+  </header>
+
+  <main class="container">
+    <div class="project-media project-gallery">
+      <a href="photography/teapot-brick-wall-still-life.jpg"><img src="photography/teapot-brick-wall-still-life.jpg" alt="Porcelain teapot displayed on a carved column against an exposed brick wall"></a>
+            <a href="photography/showroom-porcelain-night.JPG"><img src="photography/showroom-porcelain-night.JPG" alt="White patterned porcelain set photographed at night in a dark showroom"></a>
+      <a href="photography/showroom-tableware-sunlight.JPG"><img src="photography/showroom-tableware-sunlight.JPG" alt="Porcelain tableware arranged on a table beneath warm sunlight"></a>
+
+    </div>
+
+    <div class="project-details">
+      <div class="project-details__main">
+        <section class="detail">
+          <h2 class="detail__title">My Role</h2>
+          <p class="detail__text">Set Design, Photography</p>
+        </section>
+        <section class="detail">
+          <h2 class="detail__title">Project Type</h2>
+          <p class="detail__text">Photography</p>
+        </section>
+      </div>
+      <div class="project-details__side">
+        <section class="detail">
+          <h2 class="detail__title">Tools</h2>
+          <p class="detail__text">Digital Camera</p>
+        </section>
+        <section class="detail">
+          <h2 class="detail__title">Year</h2>
+          <p class="detail__text">2023</p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <dialog class="image-lightbox" data-image-lightbox aria-label="Image preview">
+    <button class="image-lightbox__close" type="button" data-lightbox-close aria-label="Close image" autofocus>&times;</button>
+    <img alt="Expanded Project 03 photography image">
+  </dialog>
+  <script src="js/image-lightbox.js" defer></script>
+
+</body>
+</html>

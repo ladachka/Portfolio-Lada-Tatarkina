@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Project 02 — Photography — Lada Tatarkina</title>
+  <meta name="description" content="A jewelry still-life photograph by Lada Tatarkina.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/site-header.js" defer></script>
+</head>
+<body>
+
+  <header class="site-header container">
+    <a class="back-link" href="photography.html">← Back</a>
+    <h1 class="site-name">Jewellery Editorial</h1>
+    <p class="site-intro project-intro">A series of jewellery photographs for social media, styled with a whimsical yet minimal approach. Natural fabrics and soft, translucent lighting create a harmonious visual relationship between the jewellery and its surroundings.</p>
+  </header>
+
+  <main class="container">
+    <div class="project-media project-gallery">
+      <a href="photography/jewelry-earrings-pearl-still-life.jpg"><img src="photography/jewelry-earrings-pearl-still-life.jpg" alt="Gold star earrings with pink pearls arranged on white fabric"></a>
+      <a href="photography/pearl-necklace-shell-still-life.jpg"><img src="photography/pearl-necklace-shell-still-life.jpg" alt="Pearl necklace draped over a seashell against a dark background"></a>
+      <a href="photography/pearl-jewelry-porcelain-still-life.jpg"><img src="photography/pearl-jewelry-porcelain-still-life.jpg" alt="Gold and pearl jewelry arranged on white porcelain"></a>
+    </div>
+
+    <div class="project-details">
+      <div class="project-details__main">
+        <section class="detail">
+          <h2 class="detail__title">My Role</h2>
+          <p class="detail__text">Set Design, Photography</p>
+        </section>
+        <section class="detail">
+          <h2 class="detail__title">Project Type</h2>
+          <p class="detail__text">Client</p>
+        </section>
+      </div>
+      <div class="project-details__side">
+        <section class="detail">
+          <h2 class="detail__title">Tools</h2>
+          <p class="detail__text">Digital Camera</p>
+        </section>
+        <section class="detail">
+          <h2 class="detail__title">Year</h2>
+          <p class="detail__text">2023</p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <dialog class="image-lightbox" data-image-lightbox aria-label="Image preview">
+    <button class="image-lightbox__close" type="button" data-lightbox-close aria-label="Close image" autofocus>&times;</button>
+    <img alt="Expanded Project 02 photography image">
+  </dialog>
+  <script src="js/image-lightbox.js" defer></script>
+
+</body>
+</html>
